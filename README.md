@@ -1,6 +1,6 @@
 # nsc-auth
 
-Login por código de e-mail, compartilhado entre os apps da Paróquia N. S. do Caminho.
+Login por código de e-mail, compartilhado entre os apps.
 
 A pessoa digita o e-mail, recebe um código de 6 dígitos e ganha uma sessão.
 O pacote cuida de gerar o código, guardar só o hash, expirar, limitar tentativas,
